@@ -1,4 +1,4 @@
-View Login
+VIEW LOGIN
 
 _css = Content/LogUserIndex
 _script = Scripts/LogUserIndex
@@ -7,6 +7,10 @@ Main page:
 Views/LogUser/Index 
 
 OBS: somente o Admin tem direito de criar conta User, via implementação futura . . . 
+
+CONTROLLER LOGIN
+
+coluna TIPO (char) da tabela LogUser, contêm as descrições para abreviações no relacionamento LogUser => Tipo no ER
 
 Current:
 Trabalhando na controller para validar pelo banco de dados SQL Server com Entity . .
